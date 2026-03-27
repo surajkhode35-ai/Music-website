@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Web</title>
+    <style>
+    
+        body {
+            margin: 0;
+            padding: 20px;
+            background:grey;            
+            color: white;
+            min-height: 100vh;
+        }
+
+        h1 { color: #fff; }
+        h2 { color: white; padding-left: 10px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: black;
+            backdrop-filter: blur(10px);
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            aspect-ratio: 1/1;
+            object-fit: cover;
+            font-salign: center;
+
+        }
+
+        .logo{
+          padding: 5px;
+          color: yellow;
+          background-color: black;
+          padding-left: 13px;
+          border-radius: 6px;
+        }
+
+        audio {
+            width: 100%;
+            height: 30px;
+            margin-top: 10px;
+            border-radius: 10px;
+        }
+        button {
+          background-color: lightgreen;
+          text-decoration:none;
+          font-size:30px;
+          align: center;
+          
+        }
+        .about{
+            color: white; 
+        }
+    </style>
+</head>
+<body>
+
+   <div class="logo">
+     <h1>Music Web</h1>
+   </div>
+ 
+    <h2>Trending Songs</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.Prj7L_kAlCMNvoyR80W-0QHaLH?w=115&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+            Your Name
+            <audio controls>
+                <source src="C:\Users\thaka\Downloads\WhatsApp Audio 2026-03-20 at 3.27.46 PM (1).mpeg">
+            </audio>
+        </div>
+
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKrA50-2SFVJwtwDj_04aQ9HbsN2PDDD3erGdOiJkYyg&s">
+            Dooron Dooron
+            <audio controls>
+                <source src="C:\Users\thaka\Downloads\WhatsApp Audio 2026-03-20 at 3.27.46 PM (2).mpeg">
+            </audio>
+        </div>
+
+        <div class="card">
+            <img src=" https://i.ytimg.com/vi/QBho0Q1uW2Q/maxresdefault.jpg"> Dekha ek khwab
+            <audio controls>
+                <source src="C:\Users\thaka\Downloads\WhatsApp Audio 2026-03-20 at 3.27.46 PM (3).mpeg">
+            </audio>
+        </div>
+
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.LzHk8j0KlIUjA2Pfvu2l7QHaEK?w=326&h=183&c=7&r=0&o=7&pid=1.7&rm=3">
+            Suzume
+        <audio controls>
+                <source src="F:\Micro Project\suzume.mp3/">
+            </audio>
+        </div>
+    </div>
+
+    <h2>Famous Artist</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.nf-SrLEjJuBEMzLpIqQDLAHaJ4?w=115&h=180&c=7&r=0&o=7&pid=1.7&rm=3">Lata Mangeshkar
+        </div>
+
+    
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.5fIAc7S2UedZNhvB9m7G3wHaHa?w=181&h=181&c=7&r=0&o=7&pid=1.7&rm=3">Kishor KSumar
+        </div>
+
+<div class="card">
+            <img src="https://th.bing.com/th/id/OIP.rFsmC5PFa4jG5hCNpIzzJQHaG6?w=190&h=180&c=7&r=0&o=7&pid=1.7&rm=3">Sonu NigamS</div>
+
+<div class="card">
+            <img src="https://th.bing.com/th/id/OIP.r3fM2yU__MiikjH-2Jg75wHaFe?w=202&h=180&c=7&r=0&o=7&pid=1.7&rm=3">Udit Narayan </div>
+    </div>
+
+    <div>
+      <button> <a href="registration.html" "text-decoration: none;">Registration Form</a></button>
+    </div>
+
+     
+    <div class="about">
+        <h1 align="center">About us</h1>
+        <p align="center">Contact us : +91 9359448511</p>
+      
+        <p align="center">Join us on : Instagram, Facebook</p>
+    </div>
+
+</body>
+</html>
